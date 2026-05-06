@@ -1,1 +1,6 @@
 @import "tailwindcss";
+
+:root {
+  --primary-color: linear-gradient(90deg, #D4AD68 0%, #AA7215 100%);
+
+}

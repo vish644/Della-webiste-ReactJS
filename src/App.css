@@ -5,15 +5,7 @@
   --font-subheading: "Jost", sans-serif;
   --font-heading: "Noto Sans Display", sans-serif;
   --font-italicheading: "Pinyon Script", cursive;
-  --font-footer: "Shocka Serif", serif;
-  --font-footer-small: "DM Sans", sans-serif;
 }
-/* * {
-  margin: 0;
-  padding: 0;
-
-  box-sizing: border-box;
-} */
 
 body {
   width: 100%;
@@ -36,17 +28,4 @@ body {
 /* BACKGROUND */
 .gradient-bg {
   background-image: var(--primary-gradient);
-}
-.scroll-container {
-  display: flex;
-  width: max-content;
-  animation: scroll-left 20s linear infinite;
-}
-@keyframes scroll-left {
-  0% {
-    transform: translateX(0%);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
 }

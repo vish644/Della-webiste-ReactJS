@@ -6,10 +6,7 @@ import play from "../assets/play.png";
 import bg from "../assets/sectionb5.jpg";
 import video from "../assets/samplevideo.mp4";
 import Heading from "../common/Heading";
-<<<<<<< Updated upstream
 import SubHeading from "../common/SubHeading";
-=======
->>>>>>> Stashed changes
 const Testimonials = () => {
   const [videoSrc, setVideoSrc] = useState("");
   const [isOpen, setIsOpen] = useState(false);
@@ -30,11 +27,7 @@ const Testimonials = () => {
       <section
         className="relative px-4 sm:px-6 md:px-10 lg:px-16 xl:px-33.75! py-10 md:py-16 xl:py-20!"
         style={{
-<<<<<<< Updated upstream
            
-=======
-          padding: "80px 135px",
->>>>>>> Stashed changes
           backgroundImage: `url(${bg})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
@@ -45,7 +38,6 @@ const Testimonials = () => {
 
         <div className="relative z-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-8 px-4 sm:px-6 lg:px-0">
           {/* LEFT CONTENT */}
-<<<<<<< Updated upstream
           <div className="col-span-4 p-6 flex flex-col justify-center ">
             <Heading className="text-white mb-6">
               They Said{" "}
@@ -58,20 +50,6 @@ const Testimonials = () => {
                 the Rest.
               </span>
             </Heading>
-=======
-          <div className="col-span-4 p-6">
-            <Heading>
-      They Said{" "}
-      <span className="text-[#C9A14A] italic font-serif text-3xl">
-        Yes.
-      </span>
-      <br />
-      We Took Care of <br />
-      <span className="text-[#C9A14A] italic font-serif text-3xl">
-        the Rest.
-      </span>
-    </Heading>
->>>>>>> Stashed changes
 
             <SubHeading
               className="text-white font-light"
@@ -88,15 +66,11 @@ const Testimonials = () => {
                 onClick={() => openPopup(video)}
                 className="group relative flex-[1] hover:flex-[3] transition-all duration-500 overflow-hidden cursor-pointer"
               >
-<<<<<<< Updated upstream
                 <img
                   src={event1}
                   className="w-full h-full object-cover"
                   alt=""
                 />
-=======
-                <img src={event1} className="w-full h-full object-cover" alt="" />
->>>>>>> Stashed changes
 
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
 
@@ -114,15 +88,11 @@ const Testimonials = () => {
                 onClick={() => openPopup(video)}
                 className="group relative flex-[1] hover:flex-[3] transition-all duration-500 overflow-hidden cursor-pointer"
               >
-<<<<<<< Updated upstream
                 <img
                   src={event7}
                   className="w-full h-full object-cover"
                   alt=""
                 />
-=======
-                <img src={event7} className="w-full h-full object-cover" alt="" />
->>>>>>> Stashed changes
 
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
 
@@ -140,15 +110,11 @@ const Testimonials = () => {
                 onClick={() => openPopup(video)}
                 className="group relative flex-[1] hover:flex-[3] transition-all duration-500 overflow-hidden cursor-pointer"
               >
-<<<<<<< Updated upstream
                 <img
                   src={event8}
                   className="w-full h-full object-cover"
                   alt=""
                 />
-=======
-                <img src={event8} className="w-full h-full object-cover" alt="" />
->>>>>>> Stashed changes
 
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
 
@@ -160,7 +126,6 @@ const Testimonials = () => {
                   Arjun & Priya
                 </div>
               </div>
-
             </div>
           </div>
         </div>
@@ -188,8 +153,4 @@ const Testimonials = () => {
   );
 };
 
-<<<<<<< Updated upstream
 export default Testimonials;
-=======
-export default Testimonials;
->>>>>>> Stashed changes

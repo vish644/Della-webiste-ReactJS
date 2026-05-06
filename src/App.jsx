@@ -11,7 +11,7 @@ import Count from "./components/Count";
 
 function App() {
   return (
-    <div className="flex flex-col items-center justify-center 2xl:w-[1440px]">
+    <div className="flex flex-col items-center w-full max-w-360 mx-auto">
       <Hero />
       <WhoWeAre />
       <Venues />

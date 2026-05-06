@@ -21,7 +21,7 @@ const Count = () => {
   ];
 
   return (
-    <section className="w-full flex flex-col md:flex-row gap-10 md:gap-0 items-center justify-around bg-gradient-to-r from-[#F6C87C17] to-[#F6C87C00] py-14">
+    <section className="w-full flex flex-col md:flex-row gap-10 md:gap-0 items-center justify-around bg-linear-to-r from-[#F6C87C]/10 to-transparent py-14">
       {ScrollCount.map((item, index) => (
         <div
           key={index}

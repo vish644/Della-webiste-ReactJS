@@ -22,12 +22,11 @@ const Testimonials = () => {
   };
 
   return (
-    <div>
+    <div className="flex justify-center w-full">
       {/* SECTION */}
       <section
-        className="relative px-4 sm:px-6 md:px-10 lg:px-16 xl:px-33.75! py-10 md:py-16 xl:py-20!"
+        className="relative px-4 sm:px-6 md:px-10 lg:px-16 xl:px-33.75! py-10 md:py-16 xl:py-20! w-full flex justify-center"
         style={{
-           
           backgroundImage: `url(${bg})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
@@ -36,7 +35,7 @@ const Testimonials = () => {
         {/* Overlay */}
         <div className="absolute inset-0 bg-black opacity-70 z-10"></div>
 
-        <div className="relative z-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-8 px-4 sm:px-6 lg:px-0">
+        <div className="max-w-360 max-auto relative z-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-8 px-4 sm:px-6 lg:px-0">
           {/* LEFT CONTENT */}
           <div className="col-span-4 p-6 flex flex-col justify-center ">
             <Heading className="text-white mb-6">
@@ -44,8 +43,7 @@ const Testimonials = () => {
               <span className=" text-5xl gradient-text font-italicheading">
                 Yes.
               </span>
-             
-              We Took Care of {" "}
+              We Took Care of{" "}
               <span className="  text-5xl gradient-text font-italicheading">
                 the Rest.
               </span>
@@ -133,7 +131,7 @@ const Testimonials = () => {
 
       {/* POPUP VIDEO */}
       {isOpen && (
-        <div className="fixed inset-0 bg-black/90 flex items-center justify-center z-[9999]">
+        <div className="fixed inset-0 bg-black/90 flex items-center justify-center z-[9999] w-full">
           <video
             src={videoSrc}
             className="max-h-[80%] max-w-[90%]"

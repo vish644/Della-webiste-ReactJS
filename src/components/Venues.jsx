@@ -26,7 +26,7 @@ const Venues = () => {
   };
 
   return (
-   <div className="px-4 sm:px-6 md:px-10 lg:px-16 xl:px-33.75! py-10 md:py-16 xl:py-20!">
+    <div className="px-4 sm:px-6 md:px-10 lg:px-16 xl:px-33.75!">
       {/* 🔹 Top Section (Heading + Tabs) */}
       <div className="flex justify-between items-start mb-6">
         {/* Left Content */}
@@ -45,7 +45,7 @@ const Venues = () => {
         </div>
       </div>
 
-     <div className="flex flex-col lg:flex-row lg:justify-between gap-6 lg:gap-8 mb-6 lg:mb-8">
+      <div className="flex flex-col lg:flex-row lg:justify-between gap-6 lg:gap-8 mb-6 lg:mb-8">
         {/* Description */}
         <p className="text-gray-500 ">
           Nestled across 50 acres of lush landscape, our venues range from grand

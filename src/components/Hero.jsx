@@ -1,19 +1,9 @@
 import React from "react";
 import Heading from "../common/Heading";
+import Icons from "../common/Icons";
 
 const Hero = () => {
-  return (
-    <div>
-      <Heading
-        text="Where Every Wedding Ascends"
-        classname="font-heading gradient-text"
-      />
-      <Heading
-        text="Into Grandeur"
-        classname="font-italicheading gradient-text"
-      />
-    </div>
-  );
+  return <>heero</>;
 };
 
 export default Hero;

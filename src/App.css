@@ -25,11 +25,17 @@ body {
   --primary-gradient: linear-gradient(to right, #d4ad68, #aa7215);
 }
 
+/* TEXT ONLY */
 .gradient-text {
-  background: var(--primary-gradient);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  background-image: var(--primary-gradient);
   background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent; /* cleaner than webkit-text-fill */
+}
+
+/* BACKGROUND */
+.gradient-bg {
+  background-image: var(--primary-gradient);
 }
 .scroll-container {
   display: flex;

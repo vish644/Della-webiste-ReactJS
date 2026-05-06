@@ -1,10 +1,13 @@
 import React from "react";
 
-const SubHeading = ({ text, classname = "" }) => {
+const SubHeading = ({ text, className = "", style = {} }) => {
   return (
-    <h2 className={`text-xl xl:text-2xl font-weight-500 ${classname}`}>
+    <p
+      className={`text-base xl:text-lg leading-relaxed ${className}`}
+      style={style}   // ✅ THIS LINE IS IMPORTANT
+    >
       {text}
-    </h2>
+    </p>
   );
 };
 

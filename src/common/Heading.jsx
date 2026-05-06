@@ -1,10 +1,10 @@
 import React from "react";
 
-const Heading = ({ text, classname = "" }) => {
+const Heading = ({ children, className = "" }) => {
   return (
-    <h2 className={`text-xl xl:text-2xl font-weight-500 ${classname}`}>
-      {text}
-    </h2>
+    <h1 className={`text-2xl xl:text-5xl font-medium leading-16 font-heading ${className}`}>
+      {children}
+    </h1>
   );
 };
 

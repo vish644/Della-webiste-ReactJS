@@ -11,8 +11,7 @@ import Count from "./components/Count";
 
 function App() {
   return (
-    <div className="w-full overflow-x-hidden">
-      {/* <Header /> */}
+    <div className="flex flex-col items-center w-full max-w-360 mx-auto">
       <Hero />
       <WhoWeAre />
       <Venues />

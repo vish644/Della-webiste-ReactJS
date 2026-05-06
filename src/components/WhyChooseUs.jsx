@@ -2,8 +2,8 @@ import React from "react";
 
 const WhyChooseUs = () => {
   return (
-    <div>
-      <aside className="min-h-screen flex items-center justify-center w-full px-4 py-16">
+    <div className="max-w-360 max-auto">
+      <aside className=" flex items-center justify-center w-full">
         <div className="text-center space-y-6  w-full">
           <p className="font-normal text-xs sm:text-sm uppercase font-subheading bg-[var(--primary-gradient)] gradient-text tracking-widest ">
             So, Why Settle for the Ordinary ?

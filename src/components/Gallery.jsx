@@ -3,7 +3,7 @@ import Heading from "../common/Heading";
 
 const Gallery = () => {
   return (
-    <section>
+    <section className="max-w-360 max-auto">
       <Heading text="A Canvas of Occasions Crafted" />
       <Heading text="The Della Way" />
     </section>

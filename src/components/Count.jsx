@@ -1,5 +1,6 @@
 import React from "react";
 import ScrollCounter from "../common/ScrollCounter";
+import PlanWeddingForm from "../common/PlanWeddingForm";
 
 const Count = () => {
   const ScrollCount = [
@@ -21,7 +22,7 @@ const Count = () => {
   ];
 
   return (
-    <section className="w-full flex flex-col md:flex-row gap-10 md:gap-0 items-center justify-around bg-linear-to-r from-[#F6C87C]/10 to-transparent py-14">
+    <section className="w-full flex flex-col md:flex-row gap-10 md:gap-0 items-center justify-around bg-linear-to-r from-[#F6C87C]/10 to-transparent max-w-360 max-auto py-10">
       {ScrollCount.map((item, index) => (
         <div
           key={index}

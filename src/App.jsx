@@ -12,7 +12,7 @@ import Count from "./components/Count";
 function App() {
   return (
     <div className="w-full overflow-x-hidden">
-      <Header />
+      {/* <Header /> */}
       <Hero />
       <WhoWeAre />
       <Venues />

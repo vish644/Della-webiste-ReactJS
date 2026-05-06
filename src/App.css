@@ -1,6 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Jost:wght@100..900&family=Noto+Sans+Display:wght@100..900&family=Pinyon+Script&display=swap");
 @import "tailwindcss";
+@theme {
+  --font-body: "Manrope", sans-serif;
+  --font-subheading: "Jost", sans-serif;
+  --font-heading: "Noto Sans Display", sans-serif;
+  --font-italicheading: "Pinyon Script", cursive;
+  --font-footer: "Shocka Serif", serif;
+  --font-footer-small: "DM Sans", sans-serif;
+}
+* {
+  margin: 0;
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  height: 100%;
+  font-family: "Manrope", sans-serif;
+}
 
 :root {
-  --primary-color: linear-gradient(90deg, #D4AD68 0%, #AA7215 100%);
+  --primary-gradient: linear-gradient(to right, #d4ad68, #aa7215);
+}
 
+.gradient-text {
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.scroll-container {
+  display: flex;
+  width: max-content;
+  animation: scroll-left 20s linear infinite;
+}
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
 }

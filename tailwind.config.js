@@ -5,7 +5,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        "primary-gradient": "linear-gradient(to right, #d4ad68, #aa7215)",
+        "primary-golden": "#d4ad68",
       },
       fontFamily: {
         body: ["Manrope", "sans-serif"],

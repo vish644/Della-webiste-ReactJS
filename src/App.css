@@ -23,11 +23,15 @@ body {
 
 :root {
   --primary-gradient: linear-gradient(to right, #d4ad68, #aa7215);
+  /* --primary-golden: #d4ad68; */
 }
 
-.herobg{
-  background: linear-gradient(180deg, rgba(0,0,0,0.72) -68.03%, rgba(0,0,0,0) 100%);
-
+.herobg {
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.72) -68.03%,
+    rgba(0, 0, 0, 0) 100%
+  );
 }
 
 /* TEXT ONLY */

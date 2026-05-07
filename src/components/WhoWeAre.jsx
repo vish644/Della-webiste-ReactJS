@@ -6,19 +6,19 @@ import img3 from "../assets/imges/Rectangle24.png";
 import img4 from "../assets/imges/Rectangle25.png";
 const WhoWeAre = () => {
   return (
-    <div id="whoweare" className=" min-h-screen w-full">
+    <div id="whoweare" className=" w-full max-w-360">
       <section>
         <div className=" text-center  space-y-5">
-          <p className="font-normal font-subheading text-sm uppercase bg-[var(--primary-gradient)] gradient-text  p-3 md:p-0">
+          <p className="font-normal font-subheading text-sm uppercase bg-(--primary-gradient) gradient-text  p-3 md:p-0">
             With Opulence That outlasts occasions
           </p>
           <h2 className="font-normal font-heading text-5xl space-y-5 p-3 md:p-0">
             your{" "}
-            <span className=" bg-[var(--primary-gradient)] gradient-text text-6xl font-italicheading">
+            <span className=" bg-(--primary-gradient) gradient-text text-6xl font-italicheading">
               love
             </span>{" "}
             Deserves the{" "}
-            <span className=" bg-[var(--primary-gradient)] gradient-text text-6xl font-italicheading">
+            <span className=" bg-(--primary-gradient) gradient-text text-6xl font-italicheading">
               Grandest Stage.
             </span>
           </h2>

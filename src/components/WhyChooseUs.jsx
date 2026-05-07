@@ -9,7 +9,7 @@ const WhyChooseUs = () => {
           <SubHeading
             text={"So, Why Settle for the Ordinary ?"}
             className={
-              "font-normal text-xs sm:text-sm uppercase font-subheading bg-[var(--primary-gradient)] gradient-text tracking-widest"
+              "font-normal text-xs sm:text-sm uppercase font-subheading bg-var(--primary-gradient)] gradient-text tracking-widest"
             }
           />
           <div className="space-y-3 sm:space-y-4 md:space-y-5">
@@ -19,7 +19,7 @@ const WhyChooseUs = () => {
 
             <h2 className="font-normal text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
               Only Della{" "}
-              <span className="font-normal text-3xl sm:text-4xl md:text-5xl lg:text-6xl bg-[var(--primary-gradient)] gradient-text font-italicheading">
+              <span className="font-normal text-3xl sm:text-4xl md:text-5xl lg:text-6xl bg-(--primary-gradient) gradient-text font-italicheading">
                 Can Transform.
               </span>
             </h2>
@@ -38,7 +38,7 @@ const WhyChooseUs = () => {
           {/* ✅ BETTER GRID SPACING */}
           <section className="grid grid-cols-1 sm:grid-cols-2 gap-y-10 gap-x-16 mt-6">
             <div>
-              <h4 className="font-semibold text-lg sm:text-xl md:text-2xl bg-[var(--primary-gradient)] gradient-text font-heading">
+              <h4 className="font-semibold text-lg sm:text-xl md:text-2xl bg-(--primary-gradient) gradient-text font-heading">
                 The Sublime
               </h4>
               <p className="font-light text-xs sm:text-sm font-subheading text-black/70 mt-2">
@@ -47,7 +47,7 @@ const WhyChooseUs = () => {
             </div>
 
             <div>
-              <h4 className="font-semibold text-lg sm:text-xl md:text-2xl bg-[var(--primary-gradient)] gradient-text font-heading">
+              <h4 className="font-semibold text-lg sm:text-xl md:text-2xl bg-(--primary-gradient) gradient-text font-heading">
                 Flawless By Design
               </h4>
               <p className="font-light text-xs sm:text-sm font-subheading text-black/70 mt-2">
@@ -56,7 +56,7 @@ const WhyChooseUs = () => {
             </div>
 
             <div>
-              <h4 className="font-semibold text-lg sm:text-xl md:text-2xl bg-[var(--primary-gradient)] gradient-text font-heading">
+              <h4 className="font-semibold text-lg sm:text-xl md:text-2xl bg-(--primary-gradient) gradient-text font-heading">
                 All Honoured
               </h4>
               <p className="font-light text-xs sm:text-sm font-subheading text-black/70 mt-2">
@@ -66,7 +66,7 @@ const WhyChooseUs = () => {
             </div>
 
             <div>
-              <h4 className="font-semibold text-lg sm:text-xl md:text-2xl bg-[var(--primary-gradient)] gradient-text font-heading">
+              <h4 className="font-semibold text-lg sm:text-xl md:text-2xl bg-(--primary-gradient) gradient-text font-heading">
                 Your Dream Ascends
               </h4>
               <p className="font-light text-xs sm:text-sm font-subheading text-black/70 mt-2">

@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import ballroom from "../assets/separatePage/hero.png";
 import area from "../assets/separatePage/area.svg";
 import maxcapacity from "../assets/separatePage/maxcapacity.svg";
@@ -13,10 +13,15 @@ import otherImage2 from "../assets/separatePage/otherImage2.jpg";
 import otherImage3 from "../assets/separatePage/otherImage3.png";
 import otherImage4 from "../assets/separatePage/otherImage4.png";
 import otherImage5 from "../assets/separatePage/otherImage5.png";
+import { useNavigate } from "react-router-dom";
 import Heading from "../common/Heading";
 import SubHeading from "../common/SubHeading";
+import PlanWeddingForm from "../common/PlanWeddingForm";
 
 const About = () => {
+  const navigate = useNavigate();
+  const [isFormOpen, setIsFormOpen] = useState(false);
+
   const capacityList = [
     { text: "14,000 sq.ft.", img: area },
     { text: "600 pax", img: maxcapacity },
@@ -166,7 +171,10 @@ const About = () => {
         </Heading>
         <main className="flex w-full justify-center gap-6">
           <div className="p-px gradient-bg">
-            <button className="flex items-center justify-center text-base max-sm:text-sm  bg-white px-6 py-3 max-sm:px-3 max-sm:py-2 h-fit gap-3  ">
+            <button
+              className="flex items-center justify-center text-base max-sm:text-sm  bg-white px-6 py-3 max-sm:px-3 max-sm:py-2 h-fit gap-3  "
+              onClick={() => navigate("/")}
+            >
               <svg
                 width="8"
                 height="14"
@@ -187,8 +195,8 @@ const About = () => {
                     y2="6.707"
                     gradientUnits="userSpaceOnUse"
                   >
-                    <stop stop-color="#D4AD68" />
-                    <stop offset="1" stop-color="#AA7215" />
+                    <stop stopColor="#D4AD68" />
+                    <stop offset="1" stopColor="#AA7215" />
                   </linearGradient>
                 </defs>
               </svg>
@@ -198,7 +206,10 @@ const About = () => {
           </div>
 
           <div className="p-px gradient-bg">
-            <button className="flex items-center justify-center text-base max-sm:text-sm  gradient-bg px-6 py-3 max-sm:px-3 max-sm:py-2 h-fit gap-3  ">
+            <button
+              className="flex items-center justify-center text-base max-sm:text-sm  gradient-bg px-6 py-3 max-sm:px-3 max-sm:py-2 h-fit gap-3  "
+              onClick={() => setIsFormOpen(true)}
+            >
               <span className="text-white">Plan My Wedding </span>
               <svg
                 width="8"
@@ -216,6 +227,21 @@ const About = () => {
           </div>
         </main>
       </section>
+
+      {/* Form  */}
+      {isFormOpen && (
+        <div
+          className="fixed inset-0 bg-black/20 flex items-center justify-center z-50"
+          onClick={() => setIsFormOpen(false)}
+        >
+          <div
+            className="bg-white w-[90%] sm:w-[70%] md:w-[50%] lg:w-[40%] max-h-[90vh] overflow-y-auto"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <PlanWeddingForm onclose={() => setIsFormOpen(false)} />
+          </div>
+        </div>
+      )}
     </div>
   );
 };

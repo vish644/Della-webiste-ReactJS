@@ -58,11 +58,11 @@ const Testimonials = () => {
 
           {/* RIGHT GALLERY */}
           <div className="col-span-8 flex">
-            <div className="flex gap-6 w-full h-[420px]">
+            <div className="flex gap-6 w-full h-105">
               {/* CARD 1 */}
               <div
                 onClick={() => openPopup(video)}
-                className="group relative flex-[1] hover:flex-[3] transition-all duration-500 overflow-hidden cursor-pointer"
+                className="group relative flex-1 hover:flex-3 transition-all duration-500 overflow-hidden cursor-pointer"
               >
                 <img
                   src={event1}
@@ -70,7 +70,7 @@ const Testimonials = () => {
                   alt=""
                 />
 
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent"></div>
 
                 <div className="absolute inset-0 flex items-center justify-center">
                   <img src={play} className=" " alt="" />
@@ -84,7 +84,7 @@ const Testimonials = () => {
               {/* CARD 2 */}
               <div
                 onClick={() => openPopup(video)}
-                className="group relative flex-[1] hover:flex-[3] transition-all duration-500 overflow-hidden cursor-pointer"
+                className="group relative flex-1 hover:flex-3 transition-all duration-500 overflow-hidden cursor-pointer"
               >
                 <img
                   src={event7}
@@ -92,7 +92,7 @@ const Testimonials = () => {
                   alt=""
                 />
 
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent"></div>
 
                 <div className="absolute inset-0 flex items-center justify-center">
                   <img src={play} className=" " alt="" />
@@ -106,7 +106,7 @@ const Testimonials = () => {
               {/* CARD 3 */}
               <div
                 onClick={() => openPopup(video)}
-                className="group relative flex-[1] hover:flex-[3] transition-all duration-500 overflow-hidden cursor-pointer"
+                className="group relative flex-1 hover:flex-3 transition-all duration-500 overflow-hidden cursor-pointer"
               >
                 <img
                   src={event8}
@@ -114,7 +114,7 @@ const Testimonials = () => {
                   alt=""
                 />
 
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent"></div>
 
                 <div className="absolute inset-0 flex items-center justify-center">
                   <img src={play} className=" " alt="" />
@@ -131,7 +131,7 @@ const Testimonials = () => {
 
       {/* POPUP VIDEO */}
       {isOpen && (
-        <div className="fixed inset-0 bg-black/90 flex items-center justify-center z-[9999] w-full">
+        <div className="fixed inset-0 bg-black/90 flex items-center justify-center z-9999 w-full">
           <video
             src={videoSrc}
             className="max-h-[80%] max-w-[90%]"

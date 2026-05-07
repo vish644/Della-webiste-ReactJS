@@ -44,18 +44,18 @@ const WhoWeAre = () => {
       {/* SCROLL IMAGES */}
       <div className="overflow-hidden whitespace-nowrap mt-6 w-full max-w-360">
         <div className="scroll-container flex gap-4 sm:gap-6">
-          <img src={img} className="w-40 sm:w-48 md:w-60 flex-shrink-0" />
-          <img src={img1} className="w-40 sm:w-48 md:w-60 flex-shrink-0" />
-          <img src={img2} className="w-40 sm:w-48 md:w-60 flex-shrink-0" />
-          <img src={img3} className="w-40 sm:w-48 md:w-60 flex-shrink-0" />
+          <img src={img} className="w-40 sm:w-48 md:w-60 shrink-0" />
+          <img src={img1} className="w-40 sm:w-48 md:w-60 shrink-0" />
+          <img src={img2} className="w-40 sm:w-48 md:w-60 shrink-0" />
+          <img src={img3} className="w-40 sm:w-48 md:w-60 shrink-0" />
           <img src={img4} className="w-40 sm:w-48 md:w-60 shrink-0" />
 
           {/* duplicate */}
-          <img src={img} className="w-40 sm:w-48 md:w-60 flex-shrink-0" />
-          <img src={img1} className="w-40 sm:w-48 md:w-60 flex-shrink-0" />
-          <img src={img2} className="w-40 sm:w-48 md:w-60 flex-shrink-0" />
-          <img src={img3} className="w-40 sm:w-48 md:w-60 flex-shrink-0" />
-          <img src={img4} className="w-40 sm:w-48 md:w-60 flex-shrink-0" />
+          <img src={img} className="w-40 sm:w-48 md:w-60 shrink-0" />
+          <img src={img1} className="w-40 sm:w-48 md:w-60 shrink-0" />
+          <img src={img2} className="w-40 sm:w-48 md:w-60 shrink-0" />
+          <img src={img3} className="w-40 sm:w-48 md:w-60 shrink-0" />
+          <img src={img4} className="w-40 sm:w-48 md:w-60 shrink-0" />
         </div>
       </div>
     </div>

@@ -8,18 +8,12 @@ import Gallery from "./components/Gallery";
 import Testimonials from "./components/Testimonials";
 import WhyChooseUs from "./components/WhyChooseUs";
 import Count from "./components/Count";
+import { Outlet } from "react-router-dom";
 
 function App() {
   return (
-    <div className="flex flex-col items-center w-full gap-20  ">
-      <Hero />
-      <WhoWeAre />
-      <Venues />
-      <Count />
-      <Gallery />
-      <Testimonials />
-      <WhyChooseUs />
-      <Footer />
+    <div className="flex flex-col items-center w-full max-w-360 mx-auto">
+      <Outlet />
     </div>
   );
 }

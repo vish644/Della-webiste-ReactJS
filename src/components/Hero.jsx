@@ -1,4 +1,5 @@
 import Icons from "../common/Icons";
+import { useNavigate } from "react-router-dom";
 import React, { useState } from "react";
 import PlanWeddingForm from "../common/PlanWeddingForm";
 
@@ -9,6 +10,8 @@ const Hero = () => {
     "Dining & Cuisine",
     "Bespoke Stays",
   ];
+
+  const navigate = useNavigate();
 
   const [isFormOpen, setIsFormOpen] = useState(false);
 
@@ -34,7 +37,10 @@ const Hero = () => {
             alt=""
           />
           <div className="flex gap-6">
-            <button className="flex items-center justify-center text-base max-sm:text-sm gradient-bg px-6 py-3 max-sm:px-3 max-sm:py-2 h-fit gap-3  ">
+            <button
+              onClick={() => navigate("/about")}
+              className="flex items-center justify-center text-base max-sm:text-sm gradient-bg px-6 py-3 max-sm:px-3 max-sm:py-2 h-fit gap-3  "
+            >
               <span> Explore Venues </span>
               <svg
                 width="8"

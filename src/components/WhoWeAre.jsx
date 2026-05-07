@@ -16,17 +16,17 @@ const WhoWeAre = () => {
         <SubHeading
           text={"  With Opulence That outlasts occasions"}
           className={
-            "font-normal font-subheading text-xs sm:text-sm uppercase bg-[var(--primary-gradient)] gradient-text p-2 md:p-0 tracking-widest"
+            "font-normal font-subheading text-xs sm:text-sm uppercase bg-var(--primary-gradient) gradient-text p-2 md:p-0 tracking-widest"
           }
         />
 
         <h2 className="font-normal font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug">
           your{" "}
-          <span className="bg-[var(--primary-gradient)] gradient-text text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-italicheading">
+          <span className="bg-var(--primary-gradient) gradient-text text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-italicheading">
             love
           </span>{" "}
           Deserves the{" "}
-          <span className="bg-[var(--primary-gradient)] gradient-text text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-italicheading">
+          <span className="bg-var(--primary-gradient) gradient-text text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-italicheading">
             Grandest Stage.
           </span>
         </h2>

@@ -18,7 +18,7 @@ const Home = () => {
       <Gallery />
       <Testimonials />
       <WhyChooseUs />
-      <Footer />
+      {/* <Footer /> */}
     </div>
   );
 };

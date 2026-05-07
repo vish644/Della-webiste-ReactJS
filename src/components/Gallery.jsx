@@ -22,7 +22,7 @@ const Gallery = () => {
   const lowerImages = [lower1, lower2, lower3];
 
   return (
-    <section className="w-full max-w-360">
+    <section className=" w-full max-w-360">
       <header>
         <h3 className="uppercase font-subheading tracking-[32%] gradient-text text-center">
           Where Love, at Last, Comes into its Fullness
@@ -37,14 +37,17 @@ const Gallery = () => {
       <main className="p-7 flex flex-col gap-7">
         <div className="upper flex gap-7 w-full overflow-x-scroll">
           {upperImages.map((image, i) => (
-            <div className="bg-black w-65 h-72.5transition-all duration-300 hover:w-142.5  shrink-0">
+            <div
+              className="bg-black w-65 h-72.5transition-all duration-300 hover:w-142.5  shrink-0"
+              key={i}
+            >
               <img src={image} className="w-full h-full object-cover" alt="" />
             </div>
           ))}
         </div>
         <div className="lower flex gap-7 w-full overflow-x-scroll">
           {lowerImages.map((image, i) => (
-            <div className="bg-black w-65 h-72.5 shrink-0">
+            <div className="bg-black w-65 h-72.5 shrink-0" key={i}>
               <img src={image} className="w-full h-full object-cover" alt="" />
             </div>
           ))}

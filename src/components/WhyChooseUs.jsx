@@ -2,7 +2,7 @@ import React from "react";
 
 const WhyChooseUs = () => {
   return (
-    <div className="max-w-360">
+    <div className="max-w-360 mb-20">
       <aside className=" flex items-center justify-center w-full">
         <div className="text-center space-y-6  w-full">
           <p className="font-normal text-xs sm:text-sm uppercase font-subheading bg-(--primary-gradient) gradient-text tracking-widest ">

@@ -1,4 +1,6 @@
 import Icons from "../common/Icons";
+import React, { useState } from "react";
+import PlanWeddingForm from "../common/PlanWeddingForm";
 
 const Hero = () => {
   const bottomList = [
@@ -8,8 +10,14 @@ const Hero = () => {
     "Bespoke Stays",
   ];
 
+  const [isFormOpen, setIsFormOpen] = useState(false);
+
+  const handlePlanMyWeddingForm = () => {
+    setIsFormOpen(true);
+  };
+
   return (
-    <section className="h-screen min-h-[500px] relative w-full hero">
+    <section className="h-screen min-h-[500px] relative w-full hero" id="home">
       <video
         autoplay
         loop
@@ -41,7 +49,10 @@ const Hero = () => {
                 />
               </svg>
             </button>
-            <button className="flex items-center justify-center text-base max-sm:text-sm  bg-black px-6 py-3 max-sm:px-3 max-sm:py-2 h-fit gap-3  ">
+            <button
+              className="flex items-center justify-center text-base max-sm:text-sm  bg-black px-6 py-3 max-sm:px-3 max-sm:py-2 h-fit gap-3  "
+              onClick={handlePlanMyWeddingForm}
+            >
               <span className="gradient-text">Plan My Wedding </span>
               <svg
                 width="8"
@@ -102,6 +113,20 @@ const Hero = () => {
           ))}
         </div>
       </div>
+
+      {isFormOpen && (
+        <div
+          className="fixed inset-0 bg-black/20 flex items-center justify-center z-50"
+          onClick={() => setIsFormOpen(false)}
+        >
+          <div
+            className="bg-white w-[90%] sm:w-[70%] md:w-[50%] lg:w-[40%] max-h-[90vh] overflow-y-auto"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <PlanWeddingForm onclose={() => setIsFormOpen(false)} />
+          </div>
+        </div>
+      )}
     </section>
   );
 };

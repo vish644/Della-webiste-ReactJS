@@ -4,14 +4,21 @@ import img1 from "../assets/imges/Rectangle22.png";
 import img2 from "../assets/imges/Rectangle23.png";
 import img3 from "../assets/imges/Rectangle24.png";
 import img4 from "../assets/imges/Rectangle25.png";
+import SubHeading from "../common/SubHeading";
 const WhoWeAre = () => {
   return (
-    <div id="whoweare" className="min-h-screen w-full flex flex-col items-center justify-center px-4 ">
+    <div
+      id="whoweare"
+      className="min-h-screen w-full flex flex-col items-center justify-center px-4 "
+    >
       {/* TEXT SECTION */}
       <div className="text-center space-y-4 md:space-y-5 w-full">
-        <p className="font-normal font-subheading text-xs sm:text-sm uppercase bg-[var(--primary-gradient)] gradient-text p-2 md:p-0 tracking-widest">
-          With Opulence That outlasts occasions
-        </p>
+        <SubHeading
+          text={"  With Opulence That outlasts occasions"}
+          className={
+            "font-normal font-subheading text-xs sm:text-sm uppercase bg-[var(--primary-gradient)] gradient-text p-2 md:p-0 tracking-widest"
+          }
+        />
 
         <h2 className="font-normal font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug">
           your{" "}
@@ -24,10 +31,14 @@ const WhoWeAre = () => {
           </span>
         </h2>
 
-        <p className="font-light text-sm sm:text-base md:text-lg text-black/70 font-subheading  mx-auto leading-relaxed">
-          At Della Resorts, every wedding is personal, every detail intentional,
-          crafted so you experience the day exactly as you always imagined it.
-        </p>
+        <SubHeading
+          text={
+            " At Della Resorts, every wedding is personal, every detail intentional,crafted so you experience the day exactly as you always imagined it."
+          }
+          className={
+            "font-light text-sm sm:text-base md:text-lg text-black/70 font-subheading  mx-auto leading-relaxed"
+          }
+        />
       </div>
 
       {/* SCROLL IMAGES */}

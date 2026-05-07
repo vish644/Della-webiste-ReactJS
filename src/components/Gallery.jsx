@@ -22,7 +22,7 @@ const Gallery = () => {
   const lowerImages = [lower1, lower2, lower3];
 
   return (
-    <section className="min-h-screen  w-full">
+    <section className=" w-full">
       <header>
         <h3 className="uppercase font-subheading tracking-[32%] gradient-text text-center">
           Where Love, at Last, Comes into its Fullness

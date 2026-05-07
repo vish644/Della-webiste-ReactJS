@@ -9,7 +9,7 @@ const WhoWeAre = () => {
   return (
     <div
       id="whoweare"
-      className="min-h-screen w-full flex flex-col items-center justify-center px-4 "
+      className=" w-full flex flex-col items-center justify-center px-4 "
     >
       {/* TEXT SECTION */}
       <div className="text-center space-y-4 md:space-y-5 w-full">
@@ -42,7 +42,7 @@ const WhoWeAre = () => {
       </div>
 
       {/* SCROLL IMAGES */}
-      <div className="overflow-hidden whitespace-nowrap mt-6 w-full">
+      <div className="overflow-hidden whitespace-nowrap mt-6 w-full max-w-360">
         <div className="scroll-container flex gap-4 sm:gap-6">
           <img src={img} className="w-40 sm:w-48 md:w-60 flex-shrink-0" />
           <img src={img1} className="w-40 sm:w-48 md:w-60 flex-shrink-0" />

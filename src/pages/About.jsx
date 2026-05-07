@@ -13,7 +13,6 @@ import otherImage2 from "../assets/separatePage/otherImage2.jpg";
 import otherImage3 from "../assets/separatePage/otherImage3.png";
 import otherImage4 from "../assets/separatePage/otherImage4.png";
 import otherImage5 from "../assets/separatePage/otherImage5.png";
-
 import Heading from "../common/Heading";
 import SubHeading from "../common/SubHeading";
 

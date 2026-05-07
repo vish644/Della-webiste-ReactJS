@@ -1,4 +1,3 @@
-import React from "react";
 import img from "../src/assets/della-wedding-new-logo-black.png";
 const Footer = () => {
   return (

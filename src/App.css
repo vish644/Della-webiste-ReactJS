@@ -25,6 +25,11 @@ body {
   --primary-gradient: linear-gradient(to right, #d4ad68, #aa7215);
 }
 
+.herobg{
+  background: linear-gradient(180deg, rgba(0,0,0,0.72) -68.03%, rgba(0,0,0,0) 100%);
+
+}
+
 /* TEXT ONLY */
 .gradient-text {
   background-image: var(--primary-gradient);

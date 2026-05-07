@@ -3,7 +3,7 @@ import SubHeading from "../common/SubHeading";
 
 const WhyChooseUs = () => {
   return (
-    <div className="max-w-360 max-auto minh-screen px-10 py-16 sm:py-24"
+    <div className="max-w-360 max-auto min-h-screen px-10 py-16 sm:py-28"
     id="whychooseus">
       <aside className=" flex items-center justify-center w-full">
         <div className="text-center space-y-6  w-full">
@@ -25,11 +25,9 @@ const WhyChooseUs = () => {
           </div>
 
           {/* ✅ FIXED WIDTH + CENTER */}
-          <p className="font-light text-sm sm:text-base md:text-lg text-black/70 font-subheading mx-auto leading-relaxed">
-            Hosting is easy. Transforming takes vision, craft and an obsession
-            with excellence—three things Della has spent decades perfecting.
-          </p>
-
+         
+          <SubHeading text={"   Hosting is easy. Transforming takes vision, craft and an obsessionwith excellence—three things Della has spent decades perfecting."}
+            className={"font-light text-sm sm:text-base md:text-lg text-black/70 font-subheading mx-auto leading-relaxed"}  />
           {/* ✅ BETTER GRID SPACING */}
           <section className="grid grid-cols-1 sm:grid-cols-2 gap-y-10 gap-x-16 mt-6">
             <div>

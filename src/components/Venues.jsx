@@ -26,7 +26,7 @@ const Venues = () => {
   };
 
   return (
-    <div className="px-4 sm:px-6 md:px-10 lg:px-16 xl:px-33.75!">
+    <div className="px-4 sm:px-6 md:px-10 lg:px-16 xl:px-33.75!" id="venues">
       {/* 🔹 Top Section (Heading + Tabs) */}
       <div className="flex justify-between items-start mb-6">
         {/* Left Content */}

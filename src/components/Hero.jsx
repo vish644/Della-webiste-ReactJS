@@ -20,7 +20,7 @@ const Hero = () => {
   };
 
   return (
-    <section className="h-screen min-h-[500px] relative w-full hero">
+    <section className="h-screen min-h-[500px] relative w-full hero" id="home">
       <video
         autoplay
         loop

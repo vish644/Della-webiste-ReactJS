@@ -38,7 +38,7 @@ const Venues = () => {
   };
 
   return (
-    <div className="px-4 sm:px-6 md:px-10 lg:px-16 xl:px-33.75">
+    <div className="px-4 sm:px-6 md:px-10 lg:px-16 xl:px-33.75!" id="venues">
       {/* 🔹 Top Section (Heading + Tabs) */}
       <div className="flex justify-between items-start mb-6">
         {/* Left Content */}
@@ -120,11 +120,11 @@ const Venues = () => {
             {currentItem.title}
           </h3>
 
-          <div className="bg-black py-3! px-6! flex justify-center gap-2 cursor-pointer">
-            <button
-              className="text-sm flex items-center gradient-text cursor-pointer"
-              onClick={() => navigate(currentItem.route)}
-            >
+          <div
+            className="bg-black py-3! px-6! flex justify-center gap-2 cursor-pointer"
+            onClick={() => navigate(currentItem.route)}
+          >
+            <button className="text-sm flex items-center gradient-text cursor-pointer">
               View Details <span>›</span>
             </button>
           </div>

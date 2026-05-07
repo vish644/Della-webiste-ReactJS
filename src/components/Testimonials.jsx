@@ -22,7 +22,7 @@ const Testimonials = () => {
   };
 
   return (
-    <div className="flex justify-center w-full">
+    <div className="flex justify-center w-full" id="testimonials">
       {/* SECTION */}
       <section
         className="relative px-4 sm:px-6 md:px-10 lg:px-16 xl:px-33.75! py-10 md:py-16 xl:py-20! w-full flex justify-center"

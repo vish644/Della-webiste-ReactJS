@@ -3,13 +3,14 @@ import SubHeading from "../common/SubHeading";
 
 const WhyChooseUs = () => {
   return (
-    <div className="max-w-360 max-auto min-h-screen px-10 py-16 sm:py-28"
-    id="whychooseus">
+    <div className="max-w-360 max-auto  px-10  mb-20" id="whychooseus">
       <aside className=" flex items-center justify-center w-full">
         <div className="text-center space-y-6  w-full">
-
-          <SubHeading text={"So, Why Settle for the Ordinary ?"}
-          className={"font-normal text-xs sm:text-sm uppercase font-subheading bg-[var(--primary-gradient)] gradient-text tracking-widest"}
+          <SubHeading
+            text={"So, Why Settle for the Ordinary ?"}
+            className={
+              "font-normal text-xs sm:text-sm uppercase font-subheading bg-[var(--primary-gradient)] gradient-text tracking-widest"
+            }
           />
           <div className="space-y-3 sm:space-y-4 md:space-y-5">
             <h2 className="font-normal text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
@@ -25,9 +26,15 @@ const WhyChooseUs = () => {
           </div>
 
           {/* ✅ FIXED WIDTH + CENTER */}
-         
-          <SubHeading text={"   Hosting is easy. Transforming takes vision, craft and an obsessionwith excellence—three things Della has spent decades perfecting."}
-            className={"font-light text-sm sm:text-base md:text-lg text-black/70 font-subheading mx-auto leading-relaxed"}  />
+
+          <SubHeading
+            text={
+              "   Hosting is easy. Transforming takes vision, craft and an obsessionwith excellence—three things Della has spent decades perfecting."
+            }
+            className={
+              "font-light text-sm sm:text-base md:text-lg text-black/70 font-subheading mx-auto leading-relaxed"
+            }
+          />
           {/* ✅ BETTER GRID SPACING */}
           <section className="grid grid-cols-1 sm:grid-cols-2 gap-y-10 gap-x-16 mt-6">
             <div>

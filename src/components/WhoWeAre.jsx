@@ -6,7 +6,7 @@ import img3 from "../assets/imges/Rectangle24.png";
 import img4 from "../assets/imges/Rectangle25.png";
 const WhoWeAre = () => {
   return (
-    <div className=" w-full">
+    <div id="whoweare" className=" min-h-screen w-full">
       <section>
         <div className=" text-center  space-y-5">
           <p className="font-normal font-subheading text-sm uppercase bg-[var(--primary-gradient)] gradient-text  p-3 md:p-0">

@@ -1,4 +1,3 @@
-import React from "react";
 import img from "../src/assets/della-wedding-new-logo-black.png";
 const Footer = () => {
   return (
@@ -16,9 +15,11 @@ const Footer = () => {
           <h4 className="font-bold text-base sm:text-lg md:text-xl cursor-pointer font-footer">
             Home
           </h4>
-          <h4 className="font-bold text-base sm:text-lg md:text-xl cursor-pointer font-footer ">
-            Who We Are
-          </h4>
+          <a href="/#whoweare">
+            <h4 className="font-bold text-base sm:text-lg md:text-xl cursor-pointer font-footer ">
+              Who We Are
+            </h4>
+          </a>
           <h4 className="font-bold text-base sm:text-lg md:text-xl cursor-pointer font-footer">
             Venues
           </h4>

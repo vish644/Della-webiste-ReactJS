@@ -14,7 +14,7 @@ const WhyChooseUs = () => {
           />
           <div className="space-y-3 sm:space-y-4 md:space-y-5">
             <h2 className="font-normal text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
-              Because Any venue Can Host.
+              Because Any Venue Can Host.
             </h2>
 
             <h2 className="font-normal text-2xl sm:text-3xl md:text-4xl lg:text-5xl">

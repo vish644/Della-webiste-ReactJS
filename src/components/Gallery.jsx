@@ -38,7 +38,7 @@ const Gallery = () => {
         <div className="upper flex gap-7 w-full overflow-x-scroll hide-scrollbar">
           {upperImages.map((image, i) => (
             <div
-              className="bg-black w-[380px] h-72.5 transition-all duration-300 hover:w-142.5  shrink-0"
+              className="bg-black w-65 h-72.5 transition-all duration-300 hover:w-142.5  shrink-0"
               key={i}
             >
               <img src={image} className="w-full h-full object-cover" alt="" />

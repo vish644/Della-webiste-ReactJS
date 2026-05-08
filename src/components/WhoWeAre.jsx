@@ -21,9 +21,9 @@ const WhoWeAre = () => {
         />
 
         <h2 className="font-normal font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug">
-          your{" "}
+          Your{" "}
           <span className="bg-var(--primary-gradient) gradient-text text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-italicheading">
-            love
+            Love
           </span>{" "}
           Deserves the{" "}
           <span className="bg-var(--primary-gradient) gradient-text text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-italicheading">

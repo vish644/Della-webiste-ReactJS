@@ -22,11 +22,12 @@ const Testimonials = () => {
   };
 
   return (
-    <div className="flex justify-center w-full" id="testimonials">
+    <div>
       {/* SECTION */}
       <section
-        className="relative px-4 sm:px-6 md:px-10 lg:px-16 xl:px-33.75! py-10 md:py-16 xl:py-20! w-full flex justify-center"
+        className="relative px-4 sm:px-6 md:px-10 lg:px-16 xl:px-33.75! py-10 md:py-16 xl:py-20!"
         style={{
+           
           backgroundImage: `url(${bg})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
@@ -35,7 +36,7 @@ const Testimonials = () => {
         {/* Overlay */}
         <div className="absolute inset-0 bg-black opacity-70 z-10"></div>
 
-        <div className="max-w-360 max-auto relative z-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-8 px-4 sm:px-6 lg:px-0">
+        <div className="relative z-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-8 px-4 sm:px-6 lg:px-0">
           {/* LEFT CONTENT */}
           <div className="col-span-4 p-6 flex flex-col justify-center ">
             <Heading className="text-white mb-6">
@@ -43,7 +44,8 @@ const Testimonials = () => {
               <span className=" text-5xl gradient-text font-italicheading">
                 Yes.
               </span>
-              We Took Care of{" "}
+             
+              We Took Care of {" "}
               <span className="  text-5xl gradient-text font-italicheading">
                 the Rest.
               </span>
@@ -57,81 +59,72 @@ const Testimonials = () => {
           </div>
 
           {/* RIGHT GALLERY */}
-          <div className="col-span-8 flex">
-            <div className="flex gap-6 w-full h-105">
-              {/* CARD 1 */}
-              <div
-                onClick={() => openPopup(video)}
-                className="group relative flex-1 hover:flex-3 transition-all duration-500 overflow-hidden cursor-pointer"
-              >
-                <img
-                  src={event1}
-                  className="w-full h-full object-cover"
-                  alt=""
-                />
+         {/* RIGHT GALLERY */}
+<div className="col-span-8 flex">
+  <div className="flex flex-col md:flex-row gap-4 md:gap-6 w-full md:h-[420px] h-auto">
 
-                <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent"></div>
+    {/* CARD 1 */}
+    <div
+      onClick={() => openPopup(video)}
+      className="group relative md:flex-[1] md:hover:flex-[3] flex-1 transition-all duration-500 overflow-hidden cursor-pointer h-[220px] md:h-full"
+    >
+      <img src={event1} className="w-full h-full object-cover" alt="" />
 
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <img src={play} className=" " alt="" />
-                </div>
+      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
 
-                <div className="absolute bottom-5 left-5 text-white text-sm font-semibold">
-                  Rohan & Aditi
-                </div>
-              </div>
+      <div className="absolute inset-0 flex items-center justify-center">
+        <img src={play} alt="" />
+      </div>
 
-              {/* CARD 2 */}
-              <div
-                onClick={() => openPopup(video)}
-                className="group relative flex-1 hover:flex-3 transition-all duration-500 overflow-hidden cursor-pointer"
-              >
-                <img
-                  src={event7}
-                  className="w-full h-full object-cover"
-                  alt=""
-                />
+      <div className="absolute bottom-5 left-5 text-white text-sm font-semibold">
+        Rohan & Aditi
+      </div>
+    </div>
 
-                <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent"></div>
+    {/* CARD 2 */}
+    <div
+      onClick={() => openPopup(video)}
+      className="group relative md:flex-[1] md:hover:flex-[3] flex-1 transition-all duration-500 overflow-hidden cursor-pointer h-[220px] md:h-full"
+    >
+      <img src={event7} className="w-full h-full object-cover" alt="" />
 
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <img src={play} className=" " alt="" />
-                </div>
+      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
 
-                <div className="absolute bottom-5 left-5 text-white text-sm font-semibold">
-                  Rohan & Aditi
-                </div>
-              </div>
+      <div className="absolute inset-0 flex items-center justify-center">
+        <img src={play} alt="" />
+      </div>
 
-              {/* CARD 3 */}
-              <div
-                onClick={() => openPopup(video)}
-                className="group relative flex-1 hover:flex-3 transition-all duration-500 overflow-hidden cursor-pointer"
-              >
-                <img
-                  src={event8}
-                  className="w-full h-full object-cover"
-                  alt=""
-                />
+      <div className="absolute bottom-5 left-5 text-white text-sm font-semibold">
+        Rohan & Aditi
+      </div>
+    </div>
 
-                <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent"></div>
+    {/* CARD 3 */}
+    <div
+      onClick={() => openPopup(video)}
+      className="group relative md:flex-[1] md:hover:flex-[3] flex-1 transition-all duration-500 overflow-hidden cursor-pointer h-[220px] md:h-full"
+    >
+      <img src={event8} className="w-full h-full object-cover" alt="" />
 
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <img src={play} className=" " alt="" />
-                </div>
+      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
 
-                <div className="absolute bottom-5 left-5 text-white text-sm font-semibold">
-                  Arjun & Priya
-                </div>
-              </div>
-            </div>
-          </div>
+      <div className="absolute inset-0 flex items-center justify-center">
+        <img src={play} alt="" />
+      </div>
+
+      <div className="absolute bottom-5 left-5 text-white text-sm font-semibold">
+        Arjun & Priya
+      </div>
+    </div>
+
+  </div>
+</div>
         </div>
       </section>
 
       {/* POPUP VIDEO */}
       {isOpen && (
-        <div className="fixed inset-0 bg-black/90 flex items-center justify-center z-9999 w-full">
+        <div className="fixed inset-0 bg-black/90 flex items-center justify-center z-[9999]">
           <video
             src={videoSrc}
             className="max-h-[80%] max-w-[90%]"

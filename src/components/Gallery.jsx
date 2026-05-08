@@ -22,12 +22,12 @@ const Gallery = () => {
   const lowerImages = [lower1, lower2, lower3];
 
   return (
-    <section className=" w-full max-w-360">
-      <header>
-        <h3 className="uppercase font-subheading tracking-[32%] gradient-text text-center">
+    <section id="gallery" className=" w-full max-w-360 ">
+      <header className="max-sm:px-6 flex flex-col gap-2">
+        <h3 className="uppercase font-subheading max-sm:text-xs  tracking-[32%] max-sm:tracking-[16%] gradient-text text-center">
           Where Love, at Last, Comes into its Fullness
         </h3>
-        <Heading className="font-heading text-center">
+        <Heading className="font-heading text-center ">
           A Canvas of Occasions Crafted &nbsp;
           <span className="font-italicheading gradient-text">
             The Della Way
@@ -35,19 +35,19 @@ const Gallery = () => {
         </Heading>
       </header>
       <main className="p-7 flex flex-col gap-7">
-        <div className="upper flex gap-7 w-full overflow-x-scroll">
+        <div className="upper flex gap-7 w-full overflow-x-scroll hide-scrollbar">
           {upperImages.map((image, i) => (
             <div
-              className="bg-black w-65 h-72.5transition-all duration-300 hover:w-142.5  shrink-0"
+              className="bg-black w-[380px] h-72.5 transition-all duration-300 hover:w-142.5  shrink-0"
               key={i}
             >
               <img src={image} className="w-full h-full object-cover" alt="" />
             </div>
           ))}
         </div>
-        <div className="lower flex gap-7 w-full overflow-x-scroll">
+        <div className="lower flex gap-7 w-full overflow-x-scroll hide-scrollbar">
           {lowerImages.map((image, i) => (
-            <div className="bg-black w-65 h-72.5 shrink-0" key={i}>
+            <div className="bg-black w-[570px] h-72.5 shrink-0" key={i}>
               <img src={image} className="w-full h-full object-cover" alt="" />
             </div>
           ))}
